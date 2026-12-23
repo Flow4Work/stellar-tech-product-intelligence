@@ -1,0 +1,101 @@
+{
+ "collectedAt": "2026-12-23",
+ "period": "2026-12",
+ "source": "https://chrome-stats.com/d/com.app.smartyme",
+ "crosscheck": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+ "kind": "external estimate",
+ "notes": "Google Play download estimate from Chrome-Stats, not analytics data. Google Play itself shows only the 1M+ download bracket; the Play page carries the same 3,470,847 figure. The previous month is derived from the Chrome-Stats 7-day change (+59,804 downloads) at the same weekly pace. Channels are the share of store ratings collected in the review snapshot.",
+ "months": [
+  {
+   "period": "2026-11",
+   "visits": 3211000,
+   "mom": 0
+  },
+  {
+   "period": "2026-12",
+   "visits": 3470847,
+   "mom": 8.1
+  }
+ ],
+ "channels": [
+  [
+   "Google Play",
+   "구글 플레이",
+   46.1
+  ],
+  [
+   "App Store (US)",
+   "앱스토어 미국",
+   37.3
+  ],
+  [
+   "Trustpilot",
+   "트러스트파일럿",
+   4
+  ],
+  [
+   "App Store (UK)",
+   "앱스토어 영국",
+   2.9
+  ],
+  [
+   "App Store (Canada)",
+   "앱스토어 캐나다",
+   2.7
+  ],
+  [
+   "Others",
+   "기타",
+   7
+  ]
+ ],
+ "countries": [
+  [
+   "United States",
+   "미국",
+   69.5
+  ],
+  [
+   "United Kingdom",
+   "영국",
+   5.4
+  ],
+  [
+   "Canada",
+   "캐나다",
+   5.1
+  ],
+  [
+   "Australia",
+   "호주",
+   3.8
+  ],
+  [
+   "India",
+   "인도",
+   2.9
+  ],
+  [
+   "Nigeria",
+   "나이지리아",
+   2.3
+  ]
+ ],
+ "engagement": {
+  "durationSeconds": 0,
+  "pagesPerVisit": 0,
+  "bounceRate": 0
+ },
+ "funnelSource": "https://stellartech.bamboohr.com/careers/255",
+ "terms": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+ "semrush": {
+  "status": "unavailable",
+  "url": "https://www.semrush.com/website/chrome-stats.com/overview/"
+ },
+ "targets": {
+  "visits": 5000000,
+  "bounceRate": 25,
+  "referralAI": 10
+ },
+ "baselineVisits": 3470847
+}

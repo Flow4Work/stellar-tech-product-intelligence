@@ -1,0 +1,636 @@
+{
+  "checkedAt": "2026-12-23",
+  "ratings": [
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (US)",
+      "rating": 4.55,
+      "reviewCount": 66246,
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 4.1,
+        "2": 1.6,
+        "3": 5.9,
+        "4": 12.6,
+        "5": 75.9
+      }
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "Google Play",
+      "rating": 4.3,
+      "reviewCount": 81884,
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en&gl=US",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 10.53,
+        "2": 2.63,
+        "3": 2.63,
+        "4": 13.16,
+        "5": 71.06
+      }
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (UK)",
+      "rating": 4.32,
+      "reviewCount": 5155,
+      "url": "https://apps.apple.com/gb/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (Canada)",
+      "rating": 4.3,
+      "reviewCount": 4821,
+      "url": "https://apps.apple.com/ca/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (Australia)",
+      "rating": 4.17,
+      "reviewCount": 3651,
+      "url": "https://apps.apple.com/au/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (India)",
+      "rating": 4.43,
+      "reviewCount": 2799,
+      "url": "https://apps.apple.com/in/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (Nigeria)",
+      "rating": 4.33,
+      "reviewCount": 2157,
+      "url": "https://apps.apple.com/ng/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (Philippines)",
+      "rating": 4.67,
+      "reviewCount": 1927,
+      "url": "https://apps.apple.com/ph/app/smartyme-micro-learning/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "App Store (Mexico)",
+      "rating": 4.68,
+      "reviewCount": 1720,
+      "url": "https://apps.apple.com/mx/app/smartyme-micro-aprendizaje/id6736654449",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "stellar-tech",
+      "company": "Stellar Tech",
+      "platform": "Trustpilot",
+      "rating": 4.4,
+      "reviewCount": 7140,
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 9,
+        "2": 3,
+        "3": 7,
+        "4": 15,
+        "5": 66
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "as-12638797619",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Feeling quite dumb $32 a month!! Really?",
+        "한 달에 $32라니, 좀 어이없네요!! 정말요?"
+      ],
+      "summary": [
+        "The reviewer enjoyed the $7 trial and the content but was shocked by a $32 monthly charge split into two payments, with no pre-charge notice and no way to see payment details inside the app.",
+        "$7 체험과 콘텐츠 자체는 좋았지만, 월 $32가 두 번에 나눠 결제된 데다 사전 고지도, 앱 내 결제 정보 확인 경로도 없어 황당했다는 후기. 취소는 쉬웠다고 언급."
+      ]
+    },
+    {
+      "id": "as-13919611916",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 5,
+      "titleI18n": [
+        "My thoughts",
+        "내 생각"
+      ],
+      "summary": [
+        "A reviewer with ADHD says the short interactive stories are short enough to keep their attention while still getting to the point, and wishes the text could be selected for read-aloud.",
+        "ADHD가 있는 작성자는 짧은 인터랙티브 스토리가 흥미를 잃지 않을 만큼 짧으면서 핵심은 전달한다고 평가. 텍스트 선택 후 읽어주기 기능이 있으면 좋겠다고 덧붙임."
+      ]
+    },
+    {
+      "id": "as-12404078858",
+      "topic": "trust",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Do not trust 5 star reviews",
+        "5점 후기들을 믿지 마세요"
+      ],
+      "summary": [
+        "Calls the app a scam, says the content is basic and not worth the price, and reports having to dispute the charges.",
+        "앱을 '사기'라고 부르며 콘텐츠가 기초 수준이고 가격 대비 가치가 없다고 주장. 결제 이의제기를 해야 했다고 언급."
+      ]
+    },
+    {
+      "id": "as-14426144961",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Different then what I thought but good",
+        "생각했던 것과 다르지만 좋아요"
+      ],
+      "summary": [
+        "Expected something different from the YouTube ad but likes it better: about ten topics to bounce between (parenting, business speaking, engineering, history), plus games and record-yourself activities.",
+        "유튜브 광고와 달랐지만 오히려 더 좋다고 평가. 양육·비즈니스 스피치·공학·역사 등 10여 개 주제를 오갈 수 있고, 미니 활동과 자기 목소리 녹음 비교 기능도 있다고 소개."
+      ]
+    },
+    {
+      "id": "as-14315172072",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 4,
+      "titleI18n": [
+        "Filling the Gaps",
+        "빈틈을 채워주는 앱"
+      ],
+      "summary": [
+        "Content is well written with solid illustrations and engaging games, but there are occasional translation issues, glitchy exercises and hard-to-read thin fonts.",
+        "콘텐츠가 잘 쓰여 있고 삽화와 게임도 탄탄하지만, 가끔 번역 문제와 오류 있는 문제, 읽기 힘든 얇은 글꼴이 있다고 지적."
+      ]
+    },
+    {
+      "id": "as-13793169385",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 2,
+      "titleI18n": [
+        "I want to love it - but audio is a disaster",
+        "좋아하고 싶은데 오디오가 최악이에요"
+      ],
+      "summary": [
+        "Content on 'Communication Skills' and 'Speak Eloquently' looks genuinely insightful, but audio often will not start and forcing a restart loses all progress.",
+        "'커뮤니케이션 스킬'과 '말 잘하기' 콘텐츠는 정말 유익해 보이지만, 오디오가 절반 넘게 재생되지 않고 앱을 강제 종료하면 학습 진행이 초기화된다고 불만."
+      ]
+    },
+    {
+      "id": "as-14458943395",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Not what I expected",
+        "기대와 달랐어요"
+      ],
+      "summary": [
+        "Marketing promised charisma and voice training, but the 'speak eloquently and charismatically' topic turned out to be an AI voice reading text with flat intonation that contradicts the lesson.",
+        "마케팅은 카리스마·목소리 훈련을 내세웠지만, 실제 주제는 감정 변화 없이 AI 음성으로 화면의 글만 읽어주는 방식이라 실망했다는 후기."
+      ]
+    },
+    {
+      "id": "as-12491350767",
+      "topic": "onboarding",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 1,
+      "titleI18n": [
+        "Total Scam",
+        "완전 사기예요"
+      ],
+      "summary": [
+        "Came from an Instagram ad, was forced through a long survey, got a payment link with no trial, and says the following 'gift' pages misled them into additional charges.",
+        "인스타그램 광고로 유입돼 긴 설문을 거친 뒤 체험판 없이 결제 링크로 넘어갔고, 이어진 '선물' 화면이 오해를 불러 추가 결제가 됐다고 주장."
+      ]
+    },
+    {
+      "id": "gp-1001",
+      "topic": "pricing",
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en&gl=US",
+      "rating": 5,
+      "titleI18n": [
+        "I honestly like this app, but I'm disappointed in how they over charge at the start",
+        "앱 자체는 좋지만 첫 결제가 과하게 비싸서 실망했어요"
+      ],
+      "summary": [
+        "Likes the app but says the first month was overpriced at $15.19 and then $38.99; after trying to cancel, the price dropped to $9.99, which the reviewer now finds fair and is asking for a refund.",
+        "앱은 좋지만 첫 달이 15.19달러, 이후 38.99달러로 과하게 청구됐다고 불만. 취소를 시도하자 9.99달러로 내려갔고 이제는 공정하다 여기며 환급을 요청한다고 언급."
+      ]
+    },
+    {
+      "id": "gp-1002",
+      "topic": "value",
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en&gl=US",
+      "rating": 4,
+      "titleI18n": [
+        "I am enjoying learning within the categories I have chosen",
+        "고른 카테고리로 배우는 게 즐거워요"
+      ],
+      "summary": [
+        "Enjoys learning in the chosen categories and feels less guilty than playing mindless games, though the app sometimes repeats itself and instructions can be unclear.",
+        "고른 카테고리로 배우는 게 즐겁고 무의미한 게임보다 덜 죄책감이 든다고 평가. 다만 가끔 내용이 반복되고 설명이 불명확한 점을 지적."
+      ]
+    },
+    {
+      "id": "gp-1003",
+      "topic": "value",
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en&gl=US",
+      "rating": 5,
+      "titleI18n": [
+        "this app is required for students and other individuals at home that do not have the means of purchasing hard copy handouts",
+        "교재를 살 형편이 안 되는 학생들에게 꼭 필요한 앱"
+      ],
+      "summary": [
+        "Says the app gives students who cannot buy printed handouts everything they need to understand the material, with structure, graphics and clear explanations.",
+        "종이 교재를 구입하지 못하는 학생들에게 구조·도표·설명까지 학습에 필요한 모든 것을 담고 있어 큰 도움이 된다는 칭찬 후기."
+      ]
+    },
+    {
+      "id": "tp-1127-seth",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 1,
+      "titleI18n": [
+        "There must be a LOT of bots that give great reviews because this APP IS CRAP!",
+        "'좋은 후기는 봇이 잔뜩 쓴 게 틀림없어요, 이 앱은 최악!'"
+      ],
+      "summary": [
+        "Claims the glowing reviews must be bots, and complains the first period is cheap but later months cost about $40 on the bet that users forget to cancel.",
+        "반짝이는 후기는 봇이 쓴 것이라며, 첫 달은 싸고 이후 달은 약 40달러씩 결제되어 취소를 깜빡하길 노린다는 불만."
+      ]
+    },
+    {
+      "id": "tp-1123-customer",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 1,
+      "titleI18n": [
+        "Lousy customer service with no one available to help on the phone",
+        "'전화로 도와줄 사람이 없는 형편없는 고객 서비스'"
+      ],
+      "summary": [
+        "Complains there is no phone support and no chat bot, only slow email, and says support claimed they could not find the account's email address.",
+        "전화 상담도 챗봇도 없이 느린 이메일만 받는다고 불만. 고객센터가 계정 이메일 주소를 찾지 못했다고 했다고 언급."
+      ]
+    },
+    {
+      "id": "tp-1218-diana",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 2,
+      "titleI18n": [
+        "I don't like just reading it. I'd like more rec lectures",
+        "'그냥 읽기만 하는 게 싫어요, 녹음 강의가 더 있으면 좋겠어요'"
+      ],
+      "summary": [
+        "Disappointed that the lessons are read-only; would prefer recorded lectures and says a book would have better photos.",
+        "강의라기보다 텍스트를 읽는 방식이라 실망. 녹음 강의를 원하며 사진도 책이 더 낫겠다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1215-honeysmudge",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 3,
+      "titleI18n": [
+        "I need to know WHY. Why does the resistor go on one side not the other",
+        "'이유를 알고 싶어요, 저항이 왜 한쪽에만 가야 하는지'"
+      ],
+      "summary": [
+        "Wants every exercise explained fully and says there is more guesswork than explanation in the lessons and electrical exercises.",
+        "모든 문제를 끝까지 설명해 주길 바라며, 전기 회로 문제와 강의에 설명보다 추측이 더 많다고 지적."
+      ]
+    },
+    {
+      "id": "tp-1217-deborah",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 3,
+      "titleI18n": [
+        "It is an art history class. There are too many paragraphs of explanation with no illustration",
+        "'미술사 수업인데 삽화 없이 설명 문단만 너무 많아요'"
+      ],
+      "summary": [
+        "Says the art history lesson is too text-heavy with no illustrations to clarify the point.",
+        "미술사 강의에 설명 문단만 너무 많고 핵심을 시각적으로 보여줄 삽화가 없다고 지적."
+      ]
+    },
+    {
+      "id": "tp-1217-darlene",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 3,
+      "titleI18n": [
+        "I really would like more interactive features",
+        "'상호작용 기능이 더 많았으면 좋겠어요'"
+      ],
+      "summary": [
+        "Wants more interactive features, though rates the dishwasher segment as one of the best.",
+        "상호작용 요소가 더 필요하다고 요청. 다만 식기세척기 관련 단원은 최고 수준이었다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1217-gary",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 3,
+      "titleI18n": [
+        "The topics are disjointed and not like the concepts I expected to learn",
+        "'주제들이 뒤죽박죽이고 기대한 개념과 달라요'"
+      ],
+      "summary": [
+        "Feels the topics are disjointed and do not match the concepts the reviewer expected to learn.",
+        "주제가 뒤죽박죽이며 기대했던 개념과 다르다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1122-wys",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 3,
+      "titleI18n": [
+        "I still haven't found what I'm looking for. The lessons don't seem to apply to my interests",
+        "'아직 원하는 걸 못 찾았어요, 강의가 내 관심사와 안 맞아요'"
+      ],
+      "summary": [
+        "Has not found lessons that apply to their interests, though says they will keep trying.",
+        "관심사에 맞는 강의를 아직 찾지 못했지만 계속 시도해 보겠다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1217-waterville",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 4,
+      "titleI18n": [
+        "I like the app. However, this recent lesson, drawing the eye, made me realize...",
+        "'앱은 좋아요, 다만 최근 눈 그리기 강의는…'"
+      ],
+      "summary": [
+        "Likes the app but found the 'drawing the eye' lesson explains which tools to bring without showing how to use them.",
+        "앱은 좋아하지만 '눈 그리기' 강의가 어떤 도구를 준비할지만 알려주고 실제 사용법은 제대로 알려주지 않았다고 지적."
+      ]
+    },
+    {
+      "id": "tp-1217-andre",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 4,
+      "titleI18n": [
+        "Concise and to the point. Factual but not boring.",
+        "'간결하고 요점이 확실하며 지루하지 않아요'"
+      ],
+      "summary": [
+        "Finds the lessons concise and factual but not boring, and wants more practice opportunities, especially in the maths parts.",
+        "강의가 간결하고 사실 위주지만 지루하지 않다고 평가. 특히 수학 파트에 연습 기회가 더 필요하다고 요청."
+      ]
+    },
+    {
+      "id": "tp-1217-mike",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 4,
+      "titleI18n": [
+        "I like the wiring graphics. It allows you to fail and retry.",
+        "'배선 그래픽이 마음에 들어요, 틀려보고 다시 해볼 수 있어서요'"
+      ],
+      "summary": [
+        "Likes the wiring graphics that let you fail and retry, but wants a final answer for when you are stuck and all abbreviations defined.",
+        "틀려보고 다시 시도할 수 있는 배선 그래픽을 좋아하지만, 막혔을 때 정답을 볼 수 있고 약어 설명도 있어야 한다고 요청."
+      ]
+    },
+    {
+      "id": "tp-1207-ayoung",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 4,
+      "titleI18n": [
+        "I certainly see where the programs can help in developing some skills",
+        "'이 프로그램이 기술 개발에 도움이 되는 건 알겠어요'"
+      ],
+      "summary": [
+        "Sees the value for developing skills but had a subscription issue that was not obvious to them and said the account went into automatic renewal.",
+        "역량 개발에 도움이 되는 건 알겠지만, 알아채기 어려운 구독 설정 때문에 계정이 자동 갱신됐다며 구독 안내의 명확성을 지적."
+      ]
+    },
+    {
+      "id": "tp-1215-vanhunt",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "I didn't know I was going to get charged $38 a month so when I saw the pending charge...",
+        "'한 달에 38달러가 나갈 줄 몰랐는데 결제 예정 금액을 보고…'"
+      ],
+      "summary": [
+        "Did not expect a $38 monthly charge, but says support resolved the pending charge within minutes.",
+        "월 38달러가 결제될 줄 몰랐지만, 결제 예정 금액을 보고 문의하자 고객센터가 몇 분 만에 처리해 줬다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1219-debra",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "Great product works just like it states also I got really fast help",
+        "'설명대로 잘 작동하고, 도움도 정말 빨리 받았어요'"
+      ],
+      "summary": [
+        "Says the product works as described and got a refund straight away after feeling they had paid too much.",
+        "제품이 안내대로 작동하고, 과하게 결제했다고 생각하자 환불을 바로 받았다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1215-glenn",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "I am reviewing the Physics section now. I have a science background...",
+        "'지금 물리 섹션을 보고 있는데, 과학 배경이 있어서…'"
+      ],
+      "summary": [
+        "With a science background, praises the physics section's brief puzzle-style introductions as a fresh way to revisit concepts.",
+        "과학 배경지식이 있는데도 물리 섹션의 짧은 퍼즐식 도입이 개념을 다시 되짚는 신선한 방식이라며 칭찬."
+      ]
+    },
+    {
+      "id": "tp-1218-jacob",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "One of the best free time learning experiences I've had the opportunity to try",
+        "'가장 좋았던 여가 학습 경험 중 하나예요'"
+      ],
+      "summary": [
+        "Says it replaced doomscrolling on Facebook with learning or refreshing new things, calling it one of the best leisure learning experiences.",
+        "페이스북을 무의미하게 넘기는 시간을 새로운 지식 학습으로 바꿔줬다며 최고의 여가 학습 경험 중 하나라고 칭찬."
+      ]
+    },
+    {
+      "id": "tp-1211-michaels",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "Amazingly prompt response to my inquiry about a problem I was having with the app",
+        "'앱 문제에 대해 문의했더니 놀랍도록 빨리 답이 왔어요'"
+      ],
+      "summary": [
+        "Received a response almost immediately and, after some back-and-forth, the app problem was resolved.",
+        "문의하자 거의 즉시 답변이 왔고 몇 번의 주고받음 끝에 앱 문제가 해결됐다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1121-anon",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "i couldnt login and requested help - within sconds i had a reply",
+        "'로그인이 안 돼서 도움을 요청했는데 몇 초 만에 답이 왔어요'"
+      ],
+      "summary": [
+        "Could not log in, asked for help and says support replied within seconds and got them back online quickly.",
+        "로그인이 안 돼 도움을 요청했더니 몇 초 만에 답이 오고 빠르게 해결됐다며 5점을 줌."
+      ]
+    },
+    {
+      "id": "tp-1220-mickey",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "I was really excited to start this program with them and accidentally got charged",
+        "'기대하고 시작했는데 실수로 추가 결제가 됐어요'"
+      ],
+      "summary": [
+        "Was accidentally charged for a supplemental program, and says support replied within minutes with information and resolved it.",
+        "추가 프로그램이 실수로 결제됐는데 문의하자 몇 분 만에 답변해 해결됐다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1117-sam",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "Love SmartyMe… the info gained is so valuable and delivered in a concise way",
+        "'스마티미 좋아요, 얻는 정보가 아주 유용하고 간결해요'"
+      ],
+      "summary": [
+        "Loves the app, calling the information valuable, concise and enjoyable, and also rates customer service highly.",
+        "얻는 정보가 값지고 간결하며 흥미롭게 전달된다며 앱을 칭찬하고, 고객 서비스도 좋았다고 평가."
+      ]
+    },
+    {
+      "id": "tp-1128-esther",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "What made my experience great with this app is the way the producer simplified the materials",
+        "'자료를 아주 간단하게 정리해 준 점이 가장 좋았어요'"
+      ],
+      "summary": [
+        "Praises how simply the material is explained and how quickly it can be reproduced, citing the drawing lessons.",
+        "자료를 단순하게 설명해 따라 하기 쉽다는 점을 칭찬하며 드로잉 강의를 예로 들었음."
+      ]
+    },
+    {
+      "id": "tp-1219-wanda",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "Presenting the lessons in simple bite size pieces makes it easy to comprehend",
+        "'강의를 짧게 나눠 줘서 이해하기 쉬워요'"
+      ],
+      "summary": [
+        "Finds the bite-size presentation easy to follow, with useful prior-knowledge reminders on maths-related topics.",
+        "짧게 나뉜 구성 덕분에 이해하기 쉽다고 평가. 수학 관련 주제는 사전 지식 안내도 유용했다고 언급."
+      ]
+    },
+    {
+      "id": "tp-1118-andrew",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "You guys have a very supportive team that dealt with an issue I had with subscription",
+        "'구독 문제를 처리해 준 팀이 정말 친절했어요'"
+      ],
+      "summary": [
+        "Had a subscription issue and says the support team was very supportive and handled it excellently.",
+        "구독 문제가 있었는데 고객지원 팀이 매우 친절하게 해결해 줬다고 칭찬."
+      ]
+    },
+    {
+      "id": "tp-1124-michelle",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/www.smartymeapp.com",
+      "rating": 5,
+      "titleI18n": [
+        "I was having trouble getting logged into my account",
+        "'계정 로그인에 문제가 있었어요'"
+      ],
+      "summary": [
+        "Could not log in, opened a ticket and says the account was fixed within the hour.",
+        "로그인 문제로 티켓을 접수했더니 한 시간 안에 계정이 복구됐다고 평가."
+      ]
+    },
+    {
+      "id": "as-14739044795",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Business owners",
+        "사업주라면"
+      ],
+      "summary": [
+        "A small-business owner says they bought the app to learn how to handle a conversation with an underperforming employee without upsetting her, ahead of a meeting the next day.",
+        "실적이 기대에 못 미치는 직원과 감정 상하지 않게 이야기하는 법을 배우려고 이 앱을 결제했다는 사업주. 다음 날 직원과의 면담을 앞두고 있다고 언급했다."
+      ]
+    },
+    {
+      "id": "as-13601060988",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449?see-all=reviews",
+      "rating": 3,
+      "titleI18n": [
+        "Mediocre learning but terrible connection issues",
+        "학습은 그저 그런데 연결 문제가 심각"
+      ],
+      "summary": [
+        "Says much of the content is surface level or curated from elsewhere (one lesson was just existing Vimeo videos), the app does not work offline, and there was no trial before paying $60 a year.",
+        "콘텐츠 상당수가 피상적이거나 다른 곳의 자료를 모은 수준(어떤 강의는 비메오에 이미 있는 영상 시리즈)이고, 오프라인에서는 앱이 동작하지 않으며, 연 $60을 결제하기 전에 체험판이 없었다고 지적했다."
+      ]
+    }
+  ]
+}

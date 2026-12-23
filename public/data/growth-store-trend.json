@@ -1,0 +1,51 @@
+{
+ "checkedAt": "2026-12-23",
+ "source": "Chrome-Stats",
+ "sourceUrl": "https://chrome-stats.com/d/com.app.smartyme",
+ "trendsUrl": "https://chrome-stats.com/d/com.app.smartyme/trends",
+ "keywordsUrl": [
+  {
+   "smarty me": "#1 play rank, difficulty 61, Google US searches/mo 5,400 (Nov 2026)"
+  },
+  {
+   "smartyme": "#1, difficulty 75, 9,900/mo"
+  },
+  {
+   "smartyme engineering": "#1, difficulty 75, 210/mo"
+  }
+ ],
+ "listingUrl": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+ "appStoreUrl": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+ "kind": "third-party estimate",
+ "note": "Chrome-Stats track for Google Play app com.app.smartyme (Android), read 2026-12-23. Google Play publishes only the install bracket (1M+); Chrome-Stats models 3,470,847 downloads. It also lists rating 4.53 from 82,990 ratings, version 2.58.0 updated 2026-12-18, category rank #89 Education (Free) and #52 Education (Gross).",
+ "installs": 3470847,
+ "installsLabel": "3.5M",
+ "tierFloor": 1000000,
+ "tierLabel": "1M+",
+ "weekChange": 59804,
+ "dayChange": 11,
+ "ratingsCount": 82990,
+ "rating": 4.53,
+ "ranks": {
+  "overall": 30396,
+  "overallWeekChange": 384,
+  "educationGross": 52,
+  "educationFree": 89
+ },
+ "version": "2.58.0",
+ "updated": "2026-12-18",
+ "createdAt": "2024-11-09",
+ "weekPace": 260062,
+ "prevMonth": {
+  "period": "2026-11",
+  "installs": 3211000,
+  "note": "Derived: current estimate minus one month at the 7-day pace (59,804 per week)."
+ },
+ "target": {
+  "installs": 5000000,
+  "label": "5M",
+  "goal": "+44.1%",
+  "endPeriod": "2027-06-23",
+  "note": "1,529,153 more downloads is 26 weeks at the Chrome-Stats 7-day pace (+59,804/week), so 5M lands around 2027-06-23."
+ }
+}

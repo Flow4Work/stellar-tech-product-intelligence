@@ -1,0 +1,21 @@
+{
+  "brand": "Stellar Tech",
+  "domain": "stellartechapps.com",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Senior Product Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-23T09:36:57.681Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

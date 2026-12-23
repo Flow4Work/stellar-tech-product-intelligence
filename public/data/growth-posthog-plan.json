@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://stellartech.bamboohr.com/careers/255",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "onboarding_started",
+      "First onboarding screen becomes visible in a new session",
+      "client",
+      "locale,platform,install_source"
+    ],
+    [
+      "onboarding_completed",
+      "User finishes the last onboarding step and reaches home",
+      "client",
+      "step_count,interest_count,seconds_onboarding,experiment_variant"
+    ],
+    [
+      "interest_selected",
+      "User picks an interest or topic in onboarding",
+      "client",
+      "interest_id,interest_count,platform"
+    ],
+    [
+      "lesson_started",
+      "User opens a daily 15-minute lesson",
+      "client",
+      "lesson_id,category,day_since_install"
+    ],
+    [
+      "lesson_completed",
+      "User reaches the end of a lesson",
+      "server",
+      "lesson_id,category,streak_day,seconds_on_lesson"
+    ],
+    [
+      "story_started",
+      "User opens an interactive novel chapter",
+      "client",
+      "story_id,chapter,day_since_install"
+    ],
+    [
+      "story_completed",
+      "User reaches the end of a novel chapter",
+      "server",
+      "story_id,chapter,choices_made,seconds_on_story"
+    ],
+    [
+      "story_feedback_viewed",
+      "User opens the personalised analytics screen after a story",
+      "client",
+      "story_id,score_band,experiment_variant"
+    ],
+    [
+      "paywall_viewed",
+      "Paywall or plan screen becomes visible",
+      "client",
+      "plan_length,price_shown,placement,experiment_variant"
+    ],
+    [
+      "trial_started",
+      "Store confirms the free trial or intro offer started",
+      "server",
+      "plan_length,platform,store,experiment_variant"
+    ],
+    [
+      "cancel_intent_opened",
+      "User opens the cancel or manage subscription screen",
+      "client",
+      "plan_length,tenure_weeks,pause_offered"
+    ],
+    [
+      "cancel_confirmed",
+      "Store confirms the subscription was cancelled",
+      "server",
+      "reason_code,plan_length,tenure_weeks"
+    ]
+  ]
+}

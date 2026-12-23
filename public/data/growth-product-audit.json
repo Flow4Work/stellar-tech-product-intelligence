@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://smartymeapp.com",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 1000000,
+  "perkOpens": 81884,
+  "registeredUsers": 1000000,
+  "livePerks": 66246,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 1,
+  "top": [],
+  "issues": [
+    {
+      "id": "pricing-opacity",
+      "severity": "high",
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+      "title": "Neither store shows a headline price, and reviewers describe charges they did not expect",
+      "titleKo": "어느 스토어에도 대표 가격이 없고, 리뷰에는 예상치 못한 요금 청구가 등장함",
+      "reproduce": "Open the Google Play listing and read the 'In-app purchases' line under the title; open the US App Store listing, read the price header and the In-App Purchases list, then the top review and Chrome-Stats' Reviews summary.",
+      "reproduceKo": "구글 플레이 목록 제목 아래 'In-app purchases' 줄을 보고, 미국 앱스토어 목록의 가격 헤더와 In-App Purchases 목록, 최상단 리뷰, Chrome-Stats의 Reviews 요약을 차례로 확인하세요.",
+      "observed": "Play header: 'In-app purchases · $6.99 - $119.99 per item'. App Store header: 'Free · In-App Purchases'; its In-App Purchases list shows ten rows for nine distinct SKUs (Weekly $6.99 and $7.99, Monthly $9.99 and $14.99 with 'Monthly Subscription $14.99' repeated at the end, Annual $59.99, $65.99 and $79.99, Annual Subscription Promo Offer $29.99, Infographics bundle $19.99) and gives no plan description or renewal terms. The top App Store review (05/10/2025, 'Feeling quite dumb $32 a month!! Really?') says: 'I enjoyed the $7 trial period, but didn't realize the monthly charge would be so high and charged in two payments- 1 at $7 and the other at $25' and 'no notifications at all before charging an account?'. A Google Play review from Brentton (Brento), December 9, 2026: 'I'm disappointed in how they over charge at the start. You have to try to cancel to get a better payment option. Mine is now $9.99. ... I thought it was okay at first at $15.19 the first month. The price increased to $38.99. for the next two months, then got reduced to $19.49.' Chrome-Stats' review summary lists under Cons: 'unexpected paywalls, or unclear pricing' and 'confusing or frustrating subscription and billing experiences'.",
+      "observedKo": "구글 플레이 헤더는 'In-app purchases · $6.99 - $119.99 per item'입니다. 앱스토어 헤더는 'Free · In-App Purchases'뿐이고, 아래 In-App Purchases 목록에는 10개 행/9개 상품(주간 $6.99·$7.99, 월간 $9.99·$14.99 — 'Monthly Subscription $14.99'가 맨 끝에 한 번 더 반복됨, 연간 $59.99·$65.99·$79.99, 연간 프로모션 $29.99, 인포그래픽 번들 $19.99)이 나열되지만 플랜 설명이나 갱신 조건은 없습니다. 앱스토어 최상단 리뷰(2025-10-05, 'Feeling quite dumb $32 a month!! Really?')는 '7달러 체험 기간은 좋았는데 월 요금이 이렇게 높을 줄 몰랐고 $7과 $25로 두 번에 나눠 청구됐다', '청구 전 알림이 전혀 없었다'고 적습니다. 구글 플레이 리뷰 Brentton(Brento, 2026-12-09)은 '처음에 과하게 청구해서 실망했다. 더 나은 요금제를 받으려면 취소를 시도해야 했다. 지금은 $9.99다. … 첫 달 $15.19는 괜찮았는데 다음 두 달은 $38.99로 올랐고 그 뒤 $19.49로 내려갔다'고 합니다. Chrome-Stats 리뷰 요약의 단점 항목은 '예상치 못한 페이월, 불분명한 가격', '혼란스럽고 답답한 구독·결제 경험'을 꼽습니다.",
+      "impact": "A subscriber deciding whether to install sees a $6.99 floor on Play and only 'Free' on iOS, so the first real price arrives at the paywall; the reviews that rank highest on both stores are about billing surprises, which is the churn and refund driver for a paid learning subscription.",
+      "impactKo": "설치를 고민하는 사용자는 플레이에서 $6.99 하한만, iOS에서는 'Free'만 보게 되어 실제 가격은 페이월에서 처음 만납니다. 두 스토어 최상단에 노출되는 리뷰가 결제 관련 불만이라, 유료 학습 구독의 이탈·환불을 만드는 직접 원인입니다.",
+      "recommendation": "Put one plain price block ('Weekly $X, Monthly $Y, Annual $Z, auto-renews, cancel anytime') in both descriptions above the fold, collapse the ten App Store SKUs to one weekly, one monthly and one annual plan, and state the trial-to-paid charge date in the listing copy.",
+      "recommendationKo": "두 스토어 설명 상단에 '주간 $X, 월간 $Y, 연간 $Z, 자동 갱신, 언제든 취소' 형태의 단일 요금 블록을 넣고, 앱스토어 10개 SKU를 주간·월간·연간 각 1개로 줄이며, 체험 종료 후 청구일을 목록 문구에 명시하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "age-rating-mismatch",
+      "severity": "medium",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "title": "App Store rates SmartyMe 18+ while Google Play shows 'Everyone 10+'",
+      "titleKo": "앱스토어는 SmartyMe를 18+로, 구글 플레이는 'Everyone 10+'로 표기함",
+      "reproduce": "Compare the Age Rating block on the App Store listing (and the contentAdvisoryRating field of the iTunes lookup API) with the content rating line on the Google Play listing.",
+      "reproduceKo": "앱스토어 목록의 Age Rating 항목(및 iTunes lookup API의 contentAdvisoryRating)과 구글 플레이 목록의 콘텐츠 등급 표기를 비교하세요.",
+      "observed": "App Store: 'Age Rating 18+' with reasons 'Infrequent Profanity or Crude Humor, Mature or Suggestive Themes, Medical Treatment information, Alcohol, Tobacco, Drug Use or References, Sexual Content or Nudity, Guns or Other Weapons'; the iTunes lookup API returns contentAdvisoryRating '17+'. Google Play: 'Everyone 10+'.",
+      "observedKo": "앱스토어는 'Age Rating 18+'이며 사유로 '간헐적 비속어·저속한 유머, 성인·암시적 테마, 의료 치료 정보, 주류·담배·약물 언급, 성적 콘텐츠·누드, 총기·무기'를 적습니다(iTunes lookup API의 contentAdvisoryRating은 '17+'). 구글 플레이는 'Everyone 10+'입니다.",
+      "impact": "A learning app carries Apple's highest age gate, cutting it out of family and teen discovery and reading as a contradiction of the education promise; the two stores disagree, and the flagged reasons (nudity, weapons, alcohol) do not match the advertised topics of history, literature, engineering and finance.",
+      "impactKo": "학습 앱이 애플 최고 등급 게이트를 달고 있어 가족·청소년 발견 경로에서 제외되고 '교육 앱'이라는 약속과 충돌해 보입니다. 두 스토어가 서로 다른 등급을 주고, 성적 콘텐츠·무기·주류 같은 사유는 공개된 학습 주제(역사·문학·공학·금융)와 맞지 않습니다.",
+      "recommendation": "Re-answer Apple's age-rating questionnaire against the current lesson catalogue (or remove the flagged content) so iOS matches Play's Everyone 10+, and align the reason list with the lessons the app actually ships.",
+      "recommendationKo": "현재 레슨 구성을 기준으로 애플 연령 등급 설문을 다시 제출하거나(또는 문제 콘텐츠를 제거하거나) 해서 iOS 등급을 플레이의 'Everyone 10+'와 맞추고, 사유 목록도 실제 레슨 내용과 일치시키세요.",
+      "screenshot": null
+    },
+    {
+      "id": "positioning-drift",
+      "severity": "medium",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "title": "iOS title and subtitle still sell 'speak eloquently' while the description sells physics games and interactive novels",
+      "titleKo": "iOS 제목·부제는 여전히 '말을 유창하게'를 팔지만, 설명은 물리 게임과 인터랙티브 소설을 팜",
+      "reproduce": "Compare the App Store title, subtitle and category line with the feature blocks of the description; then compare with the Google Play title and its short description line.",
+      "reproduceKo": "앱스토어 제목·부제·카테고리 줄을 설명의 기능 블록과 비교하고, 이어서 구글 플레이 제목과 짧은 설명 줄과 비교하세요.",
+      "observed": "App Store: title 'SmartyMe - Micro Learning', subtitle 'Education to Speak Eloquently', category Education (iTunes genres: Education, Books). The description's first block is 'Practice Communication Skills & Small Talk Through Interactive Stories' and is followed by 'Physics, Engineering & Science Games', 'Money & Career Skills', 'Knowledge & Culture' and 'Science & Life Skills'. Google Play title: 'SmartyMe: Micro Learning App' with short description 'Physics, finance & engineering games plus real-life communication practice.'",
+      "observedKo": "앱스토어 제목은 'SmartyMe - Micro Learning', 부제는 'Education to Speak Eloquently', 카테고리는 Education(iTunes 장르: Education, Books)입니다. 설명의 첫 블록은 '커뮤니케이션 스킬과 스몰토크를 인터랙티브 스토리로 연습'이고 이어서 '물리·공학·과학 게임', '머니·커리어 스킬', '지식·문화', '과학·생활 스킬'이 나옵니다. 구글 플레이 제목은 'SmartyMe: Micro Learning App'이고 짧은 설명은 '물리·금융·공학 게임에 실생활 커뮤니케이션 연습'입니다.",
+      "impact": "Play now promises games and communication practice, but the iOS shelf card still promises eloquence training only — a physics-game or finance-game searcher scanning iOS has no reason to tap, and the App Store keyword/browse surface is capped by a Books-style subtitle.",
+      "impactKo": "플레이는 게임과 커뮤니케이션 연습을 약속하지만 iOS 카드만 여전히 '말 잘하기'만 약속합니다. 물리·금융 게임을 찾는 사용자가 iOS를 볼 때 누를 이유가 없고, 앱스토어 키워드·탐색 노출이 책 요약 앱 같은 부제에 갇힙니다.",
+      "recommendation": "Rewrite the iOS subtitle and first two screenshot captions around the leading promise ('15-min lessons + interactive stories + physics & finance games'), keep 'speak eloquently' as a feature line rather than the hook.",
+      "recommendationKo": "iOS 부제와 첫 두 장 스크린샷 캡션을 핵심 약속('하루 15분 레슨 + 인터랙티브 스토리 + 물리·금융 게임')으로 다시 쓰고, '말 잘하기'는 후킹이 아닌 기능 문장으로 옮기세요.",
+      "screenshot": null
+    },
+    {
+      "id": "listing-copy-and-updates",
+      "severity": "low",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "title": "Both stores ship the same generic bug-fix note and the iOS description is a 539-word catalogue dump",
+      "titleKo": "두 스토어 모두 똑같은 뭉뚱그린 버그 수정 문구를 쓰고, iOS 설명은 539단어 목록 나열임",
+      "reproduce": "Open the What's New / Version History sections on both store listings for the current version, and count the feature headings in the iOS description.",
+      "reproduceKo": "두 스토어 목록의 What's New·버전 기록에서 최신 버전 문구를 확인하고, iOS 설명의 기능 제목 개수를 세어 보세요.",
+      "observed": "iOS 2.58.0 (released 2026-12-21, shown as '2d ago'): 'We fixed a few bugs and polished the experience. Update now and keep learning with SmartyMe!' The previous iOS 2.57.0 (Dec 14) note is 'Thank you for learning with SmartyMe! This update includes bug fixes and smoother performance overall.' — the same sentence Google Play shows as its What's New for the Dec 19, 2026 update. The iOS description runs 539 words across 17 plain-text blocks whose headings list interactive novels, physics, engineering, electricity, plumbing & canalization, construction, auto mechanics, personal finance, finance games, investing basics, business thinking, history, literature, philosophy, art, logic & math, biology, wellness and parenting.",
+      "observedKo": "iOS 2.58.0(2026-12-21 출시, '2d ago' 표시) 문구는 '버그 몇 개를 고치고 경험을 다듬었습니다. 지금 업데이트하고 SmartyMe로 계속 학습하세요!'입니다. 직전 iOS 2.57.0(12월 14일)은 'SmartyMe와 함께 학습해 주셔서 감사합니다! 이번 업데이트에는 버그 수정과 전반적인 성능 개선이 포함됩니다.'로, 구글 플레이가 2026-12-19 업데이트의 What's New로 띄우는 문장과 완전히 같습니다. iOS 설명은 17개 평문 블록, 539단어이며 제목이 인터랙티브 소설, 물리, 공학, 전기, 배관·하수도, 건축, 자동차 정비, 개인 재무, 금융 게임, 투자 기초, 비즈니스 사고, 역사, 문학, 철학, 예술, 논리·수학, 생물, 웰니스, 육아를 차례로 나열합니다.",
+      "impact": "Release notes give a returning or would-be subscriber no evidence the app is improving, and the wall of nouns makes 15-minute lessons hard to picture; the listing does the discovery work with poor first-glance scannability.",
+      "impactKo": "업데이트 문구만 보면 앱이 좋아지고 있다는 근거를 찾기 어렵고, 명사 나열이 길어 '하루 15분 레슨'이 그려지지 않습니다. 발견을 목록이 맡지만 첫눈에 읽히지 않습니다.",
+      "recommendation": "Write one line per release that names the shipped feature or fix (the 2.56.0 notes already did: 'a new way to experience our learning program'), and cut the iOS description to 3–4 headline blocks with one outcome line each instead of every sub-topic.",
+      "recommendationKo": "버전마다 실제로 들어간 기능·수정을 한 줄씩 쓰고(2.56.0 문구처럼), iOS 설명은 모든 세부 주제를 나열하는 대신 결과 중심 한 줄이 붙은 3~4개 헤드라인 블록으로 줄이세요.",
+      "screenshot": null
+    },
+    {
+      "id": "privacy-label-mismatch",
+      "severity": "medium",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "title": "Apple declares cross-company tracking data while Play's data-safety summary only says 'may share'",
+      "titleKo": "애플은 앱 간 추적 데이터를 명시하는데, 플레이 데이터 보안 요약은 '공유할 수 있음'만 표기함",
+      "reproduce": "Open the App Store 'App Privacy' section (Data Used to Track You) and the Google Play 'Data safety' section of the same app.",
+      "reproduceKo": "같은 앱의 앱스토어 'App Privacy'(Data Used to Track You)와 구글 플레이 'Data safety' 항목을 나란히 여세요.",
+      "observed": "App Store, 'Data Used to Track You': 'The following data may be used to track you across apps and websites owned by other companies: Identifiers, Usage Data'. Google Play, Data safety: 'This app may share these data types with third parties: Personal info, App activity and 2 others' and 'This app may collect these data types: Personal info, App activity and 2 others — Data is encrypted in transit — You can request that data be deleted'. Neither summary names the third parties, and both listings point to the same privacy policy at smartymeapp.com/privacy-policy.",
+      "observedKo": "앱스토어 'Data Used to Track You'는 '다른 회사가 소유한 앱과 웹사이트에서 이용자를 추적하는 데 쓰일 수 있는 데이터: 식별자, 사용 데이터'라고 적습니다. 구글 플레이 데이터 보안은 '제3자와 공유할 수 있는 데이터 유형: 개인 정보, 앱 활동 외 2개', '수집할 수 있는 데이터 유형: 개인 정보, 앱 활동 외 2개 — 전송 중 암호화 — 데이터 삭제 요청 가능'이라고 적습니다. 두 요약 모두 제3자가 누구인지 밝히지 않으며, 두 목록 모두 smartymeapp.com/privacy-policy를 가리킵니다.",
+      "impact": "The same app tells iOS users it tracks them across other companies' apps while Android users see only a generic 'may share' line, so privacy-conscious buyers comparing the two get two different stories; for a paid learning app priced at up to $119.99 per item, that mismatch shows up at the install step.",
+      "impactKo": "같은 앱이 iOS 이용자에게는 다른 회사 앱까지 추적한다고 고지하면서 안드로이드 이용자에게는 뭉뚱그린 '공유할 수 있음'만 보여 주어, 두 스토어를 비교하는 신중한 구매자가 서로 다른 설명을 받게 됩니다. 최대 $119.99짜리 유료 학습 앱에서는 이 불일치가 설치 단계 이탈로 이어집니다.",
+      "recommendation": "Make the Play data-safety form mirror the Apple label (identifiers and usage data shared for third-party advertising) and name the categories of recipients in the policy section both listings link to.",
+      "recommendationKo": "구글 플레이 데이터 보안 양식을 애플 라벨과 같게 맞추고(제3자 광고 목적의 식별자·사용 데이터 공유), 두 목록이 연결하는 개인정보 처리방침 항목에서 수신자 범주를 밝히세요.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Google Play downloads",
+      "labelKo": "구글 플레이 다운로드",
+      "display": "1M+",
+      "value": 1000000,
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+      "quote": "1M+ Downloads · 4.3 stars · 83K reviews"
+    },
+    {
+      "label": "Google Play reviews",
+      "labelKo": "구글 플레이 리뷰",
+      "display": "81.9K",
+      "value": 81884,
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+      "quote": "81.9K reviews · 4.3 stars (5★ 58,183 · 4★ 10,774 · 3★ 2,154 · 2★ 2,154 · 1★ 8,619)"
+    },
+    {
+      "label": "App Store ratings",
+      "labelKo": "앱스토어 평가",
+      "display": "66K ratings",
+      "value": 66246,
+      "sourceUrl": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "quote": "4.5 out of 5 · 66K Ratings"
+    },
+    {
+      "label": "App Store chart rank",
+      "labelKo": "앱스토어 차트 순위",
+      "display": "#122 Education",
+      "value": 122,
+      "sourceUrl": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "quote": "Chart #122 Education (US)"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Google Play downloads",
+    "registeredUsersKo": "구글 플레이 다운로드",
+    "perkOpensEn": "Google Play reviews",
+    "perkOpensKo": "구글 플레이 리뷰",
+    "livePerksEn": "App Store ratings",
+    "livePerksKo": "앱스토어 평가",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

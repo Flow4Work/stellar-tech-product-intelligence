@@ -1,0 +1,631 @@
+{
+  "checkedAt": "2026-12-23",
+  "contentPages": [
+    [
+      "SmartyMe - Micro Learning on the App Store (US)",
+      "앱스토어 SmartyMe - Micro Learning (미국)",
+      "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449"
+    ],
+    [
+      "SmartyMe: Micro Learning App on Google Play",
+      "구글 플레이 SmartyMe: Micro Learning App",
+      "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en"
+    ],
+    [
+      "SmartyMe official site – Learn Something New in 15 Minutes a Day",
+      "SmartyMe 공식 사이트 – 하루 15분, 새로운 걸 배우는 앱",
+      "https://smartymeapp.com/"
+    ],
+    [
+      "Terms of Use",
+      "이용약관",
+      "https://smartymeapp.com/terms-of-use"
+    ],
+    [
+      "Privacy Policy",
+      "개인정보 처리방침",
+      "https://smartymeapp.com/privacy-policy"
+    ],
+    [
+      "Chrome-Stats – SmartyMe app statistics (downloads, rating, rank)",
+      "Chrome-Stats – SmartyMe 앱 통계(다운로드·평점·순위)",
+      "https://chrome-stats.com/d/com.app.smartyme"
+    ],
+    [
+      "Chrome-Stats – SmartyMe trends",
+      "Chrome-Stats – SmartyMe 추이",
+      "https://chrome-stats.com/d/com.app.smartyme/trends"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Blinkist",
+      "price": "$0.99 - $439.99 per item",
+      "free": [
+        "Non-fiction book-summary app (text + audio) built on the 15-minutes-a-day promise; the largest paid microlearning subscription and the price anchor SmartyMe is compared with.",
+        "책 요약 구독 앱(텍스트·오디오). 하루 15분이라는 약속을 내세운 마이크로러닝 최대 플레이어이자 SmartyMe가 비교되는 가격 기준점."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.blinkslabs.blinkist.android&hl=en&gl=US",
+      "note": [
+        "Non-fiction book-summary app (text + audio) built on the 15-minutes-a-day promise; the largest paid microlearning subscription and the price anchor SmartyMe is compared with.",
+        "책 요약 구독 앱(텍스트·오디오). 하루 15분이라는 약속을 내세운 마이크로러닝 최대 플레이어이자 SmartyMe가 비교되는 가격 기준점."
+      ]
+    },
+    {
+      "name": "Headway",
+      "price": "$0.99 - $399.99 per item",
+      "free": [
+        "Daily self-growth microlearning app with book summaries and a paid-social subscription funnel; its store title literally uses the \"Daily Micro Learning\" keyword SmartyMe competes for.",
+        "책 요약과 데일리 학습 플랜을 내세운 자기계발 앱. 스토어 제목에 SmartyMe와 같은 \"Daily Micro Learning\" 키워드를 직접 쓰고 유료 광고 구독 퍼널이 유사함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.headway.books&hl=en&gl=US",
+      "note": [
+        "Daily self-growth microlearning app with book summaries and a paid-social subscription funnel; its store title literally uses the \"Daily Micro Learning\" keyword SmartyMe competes for.",
+        "책 요약과 데일리 학습 플랜을 내세운 자기계발 앱. 스토어 제목에 SmartyMe와 같은 \"Daily Micro Learning\" 키워드를 직접 쓰고 유료 광고 구독 퍼널이 유사함."
+      ]
+    },
+    {
+      "name": "Lumosity",
+      "price": "$0.99 - $239.99 per item",
+      "free": [
+        "Brain-training game subscription with 4.8 stars and 10M+ installs; overlaps SmartyMe's brain-training/logic & math mini-games and chases the same \"train your brain a few minutes a day\" buyer.",
+        "평점 4.8, 다운로드 1,000만+의 두뇌 훈련 게임 구독. SmartyMe의 두뇌 훈련·논리/수학 미니게임과 겹치고 \"하루 몇 분 두뇌 훈련\" 이용자를 두고 경쟁함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.lumoslabs.lumosity&hl=en&gl=US",
+      "note": [
+        "Brain-training game subscription with 4.8 stars and 10M+ installs; overlaps SmartyMe's brain-training/logic & math mini-games and chases the same \"train your brain a few minutes a day\" buyer.",
+        "평점 4.8, 다운로드 1,000만+의 두뇌 훈련 게임 구독. SmartyMe의 두뇌 훈련·논리/수학 미니게임과 겹치고 \"하루 몇 분 두뇌 훈련\" 이용자를 두고 경쟁함."
+      ]
+    },
+    {
+      "name": "Khan Academy",
+      "price": "$21.00 - $480.00 per item",
+      "free": [
+        "Free nonprofit math and science learning app; overlaps SmartyMe's physics, engineering and logic & math lessons and is the default free alternative when learners search for science games.",
+        "무료 비영리 수학·과학 학습 앱. SmartyMe의 물리·공학·논리/수학 레슨과 겹치며, 과학 게임을 찾는 학습자가 가장 먼저 떠올리는 무료 대안임."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=org.khanacademy.android&hl=en&gl=US",
+      "note": [
+        "Free nonprofit math and science learning app; overlaps SmartyMe's physics, engineering and logic & math lessons and is the default free alternative when learners search for science games.",
+        "무료 비영리 수학·과학 학습 앱. SmartyMe의 물리·공학·논리/수학 레슨과 겹치며, 과학 게임을 찾는 학습자가 가장 먼저 떠올리는 무료 대안임."
+      ]
+    },
+    {
+      "name": "Deepstash",
+      "price": "$12.99 - $119.99 per item",
+      "free": [
+        "Idea-card microlearning app with the same \"smarter every day / replace doomscrolling\" pitch; Chrome-Stats lists deepstash among SmartyMe's competitor keywords.",
+        "아이디어 카드형 마이크로러닝 앱으로 \"매일 조금씩 더 똑똑하게, 스크롤 대신 학습\" 포지셔닝이 겹침. Chrome-Stats도 deepstash를 SmartyMe의 경쟁 키워드로 표기함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.deepstash&hl=en&gl=US",
+      "note": [
+        "Idea-card microlearning app with the same \"smarter every day / replace doomscrolling\" pitch; Chrome-Stats lists deepstash among SmartyMe's competitor keywords.",
+        "아이디어 카드형 마이크로러닝 앱으로 \"매일 조금씩 더 똑똑하게, 스크롤 대신 학습\" 포지셔닝이 겹침. Chrome-Stats도 deepstash를 SmartyMe의 경쟁 키워드로 표기함."
+      ]
+    },
+    {
+      "name": "Brilliant",
+      "price": "$21.00 - $480.00 per item",
+      "free": [
+        "Interactive, puzzle-driven math and science lessons; overlaps SmartyMe's physics/engineering games and interactive learning format at a much higher price band.",
+        "퍼즐형 인터랙티브 수학·과학 레슨 앱. SmartyMe의 물리·공학 게임과 인터랙티브 학습 형식이 겹치고 가격대는 훨씬 높음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=org.brilliant.android&hl=en&gl=US",
+      "note": [
+        "Interactive, puzzle-driven math and science lessons; overlaps SmartyMe's physics/engineering games and interactive learning format at a much higher price band.",
+        "퍼즐형 인터랙티브 수학·과학 레슨 앱. SmartyMe의 물리·공학 게임과 인터랙티브 학습 형식이 겹치고 가격대는 훨씬 높음."
+      ]
+    },
+    {
+      "name": "Imprint",
+      "price": "$15.99 - $99.99 per item",
+      "free": [
+        "Visual micro-learning subscription with illustrated bite-size chapters; same paid microlearning set and it appears in the App Store \"You Might Also Like\" row for SmartyMe.",
+        "일러스트 기반 짧은 챕터의 비주얼 마이크로러닝 구독. 같은 유료 마이크로러닝 권역이고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.polywise.lucid&hl=en&gl=US",
+      "note": [
+        "Visual micro-learning subscription with illustrated bite-size chapters; same paid microlearning set and it appears in the App Store \"You Might Also Like\" row for SmartyMe.",
+        "일러스트 기반 짧은 챕터의 비주얼 마이크로러닝 구독. 같은 유료 마이크로러닝 권역이고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ]
+    },
+    {
+      "name": "Vocal Image",
+      "price": "$0.89 - $249.99 per item",
+      "free": [
+        "AI speaking and communication coach; overlaps the Communication Skills & Small Talk interactive novels and appears in SmartyMe's App Store \"You Might Also Like\" row.",
+        "AI 스피킹·커뮤니케이션 코칭 앱. 커뮤니케이션 스킬·스몰토크 인터랙티브 소설과 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=app.vocalimage.bessia&hl=en&gl=US",
+      "note": [
+        "AI speaking and communication coach; overlaps the Communication Skills & Small Talk interactive novels and appears in SmartyMe's App Store \"You Might Also Like\" row.",
+        "AI 스피킹·커뮤니케이션 코칭 앱. 커뮤니케이션 스킬·스몰토크 인터랙티브 소설과 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ]
+    },
+    {
+      "name": "Lasta Fit",
+      "price": "$1.99 - $99.99 per item",
+      "free": [
+        "Wellness and self-care coaching app; overlaps SmartyMe's Wellness and parenting life-skills blocks and is listed in the Play \"Similar apps\" row.",
+        "웰니스·자기관리 코칭 앱. SmartyMe의 웰니스·육아 생활 스킬 영역과 겹치고 구글 플레이 \"Similar apps\"에 노출됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.lasta&hl=en&gl=US",
+      "note": [
+        "Wellness and self-care coaching app; overlaps SmartyMe's Wellness and parenting life-skills blocks and is listed in the Play \"Similar apps\" row.",
+        "웰니스·자기관리 코칭 앱. SmartyMe의 웰니스·육아 생활 스킬 영역과 겹치고 구글 플레이 \"Similar apps\"에 노출됨."
+      ]
+    },
+    {
+      "name": "memoryOS",
+      "price": "$0.99 - $159.99 per item",
+      "free": [
+        "Memory-training game app (4.8 stars); directly overlaps SmartyMe's brain-training mini-games and appears in SmartyMe's App Store \"You Might Also Like\" row.",
+        "기억력 훈련 게임 앱(평점 4.8). SmartyMe의 두뇌 훈련 미니게임과 직접 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.memoryos.app&hl=en&gl=US",
+      "note": [
+        "Memory-training game app (4.8 stars); directly overlaps SmartyMe's brain-training mini-games and appears in SmartyMe's App Store \"You Might Also Like\" row.",
+        "기억력 훈련 게임 앱(평점 4.8). SmartyMe의 두뇌 훈련 미니게임과 직접 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"에 노출됨."
+      ]
+    },
+    {
+      "name": "Skillsta",
+      "price": "$7.99 - $139.99 per item",
+      "free": [
+        "Life-skills trainer marketed on charisma and confidence; overlaps SmartyMe's communication and life-skills lessons and appears in the App Store \"You Might Also Like\" row.",
+        "카리스마·자신감을 내세우는 생활 스킬 트레이너. SmartyMe의 커뮤니케이션·생활 스킬 레슨과 겹치고 앱스토어 \"You Might Also Like\"에 노출됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.skillsta.app&hl=en&gl=US",
+      "note": [
+        "Life-skills trainer marketed on charisma and confidence; overlaps SmartyMe's communication and life-skills lessons and appears in the App Store \"You Might Also Like\" row.",
+        "카리스마·자신감을 내세우는 생활 스킬 트레이너. SmartyMe의 커뮤니케이션·생활 스킬 레슨과 겹치고 앱스토어 \"You Might Also Like\"에 노출됨."
+      ]
+    },
+    {
+      "name": "RiseGuide",
+      "price": "$9.99 - $79.99 per item",
+      "free": [
+        "Self-improvement microlearning app 'RiseGuide: Self Improvement'; overlaps the self-growth promise and is the first app in SmartyMe's App Store \"You Might Also Like\" row.",
+        "자기계발 마이크로러닝 앱(\"RiseGuide: Self Improvement\"). 자기 성장이라는 약속이 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"의 첫 번째 앱."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.riseguide.apps&hl=en&gl=US",
+      "note": [
+        "Self-improvement microlearning app 'RiseGuide: Self Improvement'; overlaps the self-growth promise and is the first app in SmartyMe's App Store \"You Might Also Like\" row.",
+        "자기계발 마이크로러닝 앱(\"RiseGuide: Self Improvement\"). 자기 성장이라는 약속이 겹치고 SmartyMe 앱스토어 \"You Might Also Like\"의 첫 번째 앱."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Show HN: I built a microlearning app to learn personal finance",
+        "Show HN: I built a microlearning app to learn personal finance"
+      ],
+      "url": "https://news.ycombinator.com/item?id=48479973",
+      "note": [
+        "Founder launch of a microlearning app for personal finance; 11 comments of discussion on the microlearning format.",
+        "개인 금융 마이크로러닝 앱 출시 글로, 마이크로러닝 형식에 대한 댓글 11개가 달림."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Microlearning apps with a TikTok-style feed to beat doomscrolling",
+        "Show HN: Microlearning apps with a TikTok-style feed to beat doomscrolling"
+      ],
+      "url": "https://news.ycombinator.com/item?id=48558412",
+      "note": [
+        "Launch post for a TikTok-style microlearning feed positioned against doomscrolling, the same positioning Stellar Tech uses.",
+        "둠스크롤 대신 TikTok식 마이크로러닝 피드를 내세운 출시 글로, 스텔라테크와 같은 포지셔닝."
+      ]
+    },
+    {
+      "title": [
+        "AI powered simple and beautiful micro learning app",
+        "AI powered simple and beautiful micro learning app"
+      ],
+      "url": "https://news.ycombinator.com/item?id=41738934",
+      "note": [
+        "Short post sharing an AI-powered micro learning app for iOS.",
+        "iOS용 AI 기반 마이크로 러닝 앱을 소개하는 짧은 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "App Store – SmartyMe - Micro Learning",
+      "url": "https://apps.apple.com/us/app/smartyme-micro-learning/id6736654449",
+      "kind": [
+        "Official app listing (4.5, 66K ratings, #122 Education, 18+)",
+        "공식 앱스토어 등록(4.5점, 평가 6.6만, 교육 차트 122위, 18+)"
+      ]
+    },
+    {
+      "name": "Google Play – SmartyMe: Micro Learning App",
+      "url": "https://play.google.com/store/apps/details?id=com.app.smartyme&hl=en",
+      "kind": [
+        "Official app listing (4.3, 83K reviews, 1M+ downloads, Everyone 10+)",
+        "공식 구글플레이 등록(4.3점, 리뷰 8.3만, 다운로드 100만+, 전체이용가 10세 이상)"
+      ]
+    },
+    {
+      "name": "Chrome-Stats – SmartyMe",
+      "url": "https://chrome-stats.com/d/com.app.smartyme",
+      "kind": [
+        "Third-party estimate profile (downloads 3,470,847, rating 4.53, 82,990 ratings, #52 Education gross)",
+        "제3자 추정 프로필(다운로드 3,470,847, 평점 4.53, 평가 82,990, 교육 매출 52위)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Show the full price and renewal date before trial end",
+        "체험 종료 전 총액·갱신일 먼저 보여주기"
+      ],
+      "body": [
+        "A top App Store review says a $7 trial turned into a $32 monthly charge split into two payments, with no pre-charge notice and no way to see payment details in the app. A recent Play review says a better price only appeared after trying to cancel, and Chrome-Stats summarises unexpected paywalls and confusing billing as a leading complaint.",
+        "앱스토어 상위 리뷰는 $7 체험이 월 $32로 두 번에 나눠 결제됐고 사전 고지도, 앱 내 결제 내역도 없었다고 말합니다. 최근 플레이 리뷰에는 해지를 시도해야 더 좋은 가격이 나왔다는 말이 있고, 크롬스태츠는 예상치 못한 결제창과 혼란스러운 과금을 대표 불만으로 정리합니다."
+      ],
+      "hypothesis": [
+        "Naming the total charge, the renewal date and the date of the next charge before the trial converts will cut first-charge cancellations and billing complaints without hurting trial starts.",
+        "체험 전환 전에 총 결제액·갱신일·다음 결제일을 적어 주면 체험 시작을 줄이지 않으면서 첫 결제 후 해지와 결제 불만이 줄 것입니다."
+      ],
+      "test": [
+        "A/B on new trial starts for two weeks: current paywall vs a plan screen that shows total charge, renewal date and a cancel-anytime line; 50/50 split, minimum 500 trial starts per arm.",
+        "신규 체험 시작자 2주 A/B: 현재 결제창 대 총액·갱신일·언제든 해지 문구를 보여 주는 요금 화면. 50/50, 각 군 최소 500건."
+      ],
+      "kpi": [
+        "Trial-to-paid rate and billing-related cancel rate in the seven days after the first charge.",
+        "체험→유료 전환율과 첫 결제 후 7일 내 결제 관련 해지율."
+      ],
+      "guardrail": [
+        "Trial starts must not fall by more than two points, and refund requests must not rise above the pre-test four-week average.",
+        "체험 시작이 2포인트 넘게 줄지 않아야 하고, 환불 요청이 시험 전 4주 평균을 넘지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-opacity"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ]
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Put pause and a cheaper plan before cancel",
+        "해지 앞에 일시정지·저가 요금제 두기"
+      ],
+      "body": [
+        "A 5-star Play review from 9 Dec 2026 says the reviewer had to try to cancel to get a better payment option and now pays $9.99. Chrome-Stats lists confusing subscription and billing experiences among the top complaints, and the posting names cancel rate as a core product metric.",
+        "2026년 12월 9일 플레이 5점 리뷰는 더 나은 결제 조건을 받으려고 해지를 시도해야 했고 지금은 $9.99를 낸다고 말합니다. 크롬스태츠는 혼란스러운 구독·과금 경험을 대표 불만으로 꼽고, 공고는 해지율을 핵심 제품 지표로 지정합니다."
+      ],
+      "hypothesis": [
+        "Offering one-tap pause, an annual swap and a reason picker before cancel confirm will lower cancel rate without raising complaints.",
+        "해지 확정 전에 원탭 일시정지, 연간 전환, 사유 선택을 주면 불만을 늘리지 않으면서 해지율이 내려갈 것입니다."
+      ],
+      "test": [
+        "A/B on cancel intent for three weeks: current cancel flow vs pause-first flow; 50/50 split, read by cancel rate and save rate.",
+        "해지 의사 사용자 3주 A/B: 현재 해지 흐름 대 일시정지 우선 흐름. 50/50, 해지율과 저장률로 판독."
+      ],
+      "kpi": [
+        "Cancel rate and save rate on cancel intent.",
+        "해지율과 해지 의사 대비 저장률."
+      ],
+      "guardrail": [
+        "Support tickets mentioning cancel must not increase.",
+        "해지 관련 고객 문의가 늘지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-opacity"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "support"
+        ]
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Make the interactive novel the first session",
+        "첫 세션을 인터랙티브 소설로"
+      ],
+      "body": [
+        "The App Store subtitle promises Education to Speak Eloquently while the listing title and description lead with Micro Learning and 15-minute daily lessons. The newest blocks are small-talk interactive novels with personalised analytics plus physics, engineering and money games, yet the first session is still a daily lesson, and Play reviews mention repetition and unclear instructions.",
+        "앱스토어 부제는 Education to Speak Eloquently를 약속하지만 목록 제목과 설명은 마이크로러닝과 15분 데일리 레슨을 앞세웁니다. 최신 블록은 개인화 분석이 붙은 스몰토크 인터랙티브 소설과 물리·공학·머니 게임인데 첫 세션은 여전히 데일리 레슨이고, 플레이 리뷰에는 반복과 불명확한 안내가 나옵니다."
+      ],
+      "hypothesis": [
+        "Opening the first session with one short branching small-talk story will raise first-session completion and D7 return against the lesson-first opening.",
+        "짧은 분기형 스몰토크 소설로 첫 세션을 열면 레슨 우선 첫 화면보다 첫 세션 완료율과 D7 복귀율이 오를 것입니다."
+      ],
+      "test": [
+        "Two-week pilot on one store: current lesson-first opening vs a 5-minute small-talk story first; read first-session completion and D7 return.",
+        "한 스토어 2주 시험: 현재 레슨 우선 첫 화면 대 5분 스몰토크 소설 우선. 첫 세션 완료율과 D7 복귀율로 판독."
+      ],
+      "kpi": [
+        "First-session completion and day-seven return rate.",
+        "첫 세션 완료율과 7일 복귀율."
+      ],
+      "guardrail": [
+        "Day-one onboarding completion must not drop in any store market.",
+        "어느 스토어 시장에서도 첫날 온보딩 완료율이 떨어지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "positioning-drift",
+          "listing-copy-and-updates"
+        ],
+        "reviewTopics": [
+          "value",
+          "onboarding"
+        ]
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "A/B the store subtitle and screenshots",
+        "스토어 부제·스크린샷 A/B"
+      ],
+      "body": [
+        "App Store shows the title SmartyMe - Micro Learning with the subtitle Education to Speak Eloquently, and the Play listing carries 24 screenshots while the latest what's new notes only mention bug fixes. Chrome-Stats shows smartyme at #1 for its own brand terms with difficulty 75, so organic growth has to come from a sharper listing promise.",
+        "앱스토어 제목은 SmartyMe - Micro Learning에 부제가 Education to Speak Eloquently이고, 플레이 목록에는 스크린샷이 24장 있지만 최신 업데이트 노트는 버그 수정만 언급합니다. 크롬스태츠에서 smartyme은 자사 브랜드 검색어 1위지만 난이도가 75라 유기적 성장은 더 선명한 목록 약속에서 나와야 합니다."
+      ],
+      "hypothesis": [
+        "A subtitle and first screenshots that lead with speaking practice and the interactive novel will raise store listing view-to-install conversion over the current micro learning wording.",
+        "말하기 연습과 인터랙티브 소설을 앞세운 부제와 첫 스크린샷이 현재 마이크로러닝 문구보다 스토어 목록 조회 대비 설치 전환율을 높일 것입니다."
+      ],
+      "test": [
+        "Play store listing experiment for three weeks: current listing vs a speaking-and-story variant; keep paid spend fixed and read install conversion from listing views.",
+        "플레이 스토어 목록 실험 3주: 현재 목록 대 말하기·소설 버전. 유료 광고비를 고정하고 목록 조회 대비 설치 전환율로 판독."
+      ],
+      "kpi": [
+        "Store listing view-to-install conversion.",
+        "스토어 목록 조회 대비 설치 전환율."
+      ],
+      "guardrail": [
+        "Average rating must stay at or above the current 4.3 on Google Play and 4.5 on the App Store.",
+        "평균 평점이 현재 구글플레이 4.3, 앱스토어 4.5 이상을 유지해야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "listing-copy-and-updates",
+          "positioning-drift"
+        ],
+        "reviewTopics": [
+          "value"
+        ]
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Ask for a rating after the first story",
+        "첫 소설 뒤에 평점 요청하기"
+      ],
+      "body": [
+        "Google Play shows 4.3 from 81.9K reviews with 8,619 one-star ratings, about 10.5% of 81,884, while the App Store sits at 4.5 from 66K ratings. Play reviews cite overcharging at the start and repetition, so the satisfied moment after a finished story is where a rating prompt belongs, not a payment screen.",
+        "구글플레이는 4.3점, 81.9K 리뷰이고 1점이 81,884건 중 8,619건으로 약 10.5%이며, 앱스토어는 66K 평점에 4.5점입니다. 플레이 리뷰는 초기 과금과 반복을 지적하므로 평점 요청은 결제 화면이 아니라 소설을 마친 만족스러운 순간에 놓여야 합니다."
+      ],
+      "hypothesis": [
+        "Asking for an in-app rating right after a first finished story will lift rating volume from engaged users and nudge the average up without hurting D7 return.",
+        "첫 소설을 마친 직후 앱 내 평점을 요청하면 D7 복귀율을 해치지 않으면서 참여 사용자의 평점 수가 늘고 평균이 오를 것입니다."
+      ],
+      "test": [
+        "A/B on users who finish their first story for three weeks: rating prompt after the story vs after a lesson; 50/50 split, read by rating volume per 1,000 completed stories and average rating.",
+        "첫 소설을 완료한 사용자 3주 A/B: 소설 뒤 평점 요청 대 레슨 뒤 요청. 50/50, 완료 소설 1,000건당 평점 수와 평균 평점으로 판독."
+      ],
+      "kpi": [
+        "Rating volume per 1,000 completed stories and average store rating.",
+        "완료된 소설 1,000건당 평점 수와 스토어 평균 평점."
+      ],
+      "guardrail": [
+        "Day-seven return must not fall, and no prompt may appear on cancel or payment-error screens.",
+        "7일 복귀율이 떨어지면 안 되고, 해지·결제 오류 화면에는 요청을 띄우지 않습니다."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "value",
+          "support"
+        ]
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Fix the age rating and privacy label first",
+        "연령 등급·개인정보 표기 먼저 정리"
+      ],
+      "body": [
+        "The App Store page shows an 18+ age rating while Apple's content advisory field for the same app says 17+, and Google Play rates the app Everyone 10+. The App Store privacy label lists Identifiers and Usage Data as used to track you and Contact Info as linked to you, while the Play data safety section says personal info and app activity may be shared.",
+        "앱스토어 페이지는 연령 등급을 18+로 표시하지만 같은 앱의 애플 콘텐츠 고지 항목은 17+이고, 구글플레이는 Everyone 10+로 분류합니다. 앱스토어 개인정보 표기는 식별자와 사용 데이터를 추적에 사용하고 연락처를 연결한다고 적으며, 플레이 데이터 보안 항목은 개인정보와 앱 활동을 공유할 수 있다고 적습니다."
+      ],
+      "hypothesis": [
+        "Aligning the age rating across both stores and tightening the privacy label to what the app actually collects will remove a trust blocker before paid installs scale.",
+        "두 스토어의 연령 등급을 맞추고 개인정보 표기를 실제 수집 범위에 맞추면 유료 설치를 늘리기 전에 신뢰 장벽이 사라질 것입니다."
+      ],
+      "test": [
+        "Correct the age rating and privacy details in both consoles, then compare listing view-to-install conversion and install volume in matched markets for the four weeks after against the four weeks before.",
+        "두 콘솔에서 연령 등급과 개인정보 항목을 고친 뒤, 같은 시장의 직전 4주와 직후 4주 목록 조회 대비 설치 전환율·설치량을 비교합니다."
+      ],
+      "kpi": [
+        "Store listing view-to-install conversion and install volume per market.",
+        "시장별 스토어 목록 조회 대비 설치 전환율과 설치량."
+      ],
+      "guardrail": [
+        "No change in paid spend during the comparison window.",
+        "비교 기간 동안 유료 광고비를 바꾸지 않습니다."
+      ],
+      "evidence": {
+        "audit": [
+          "age-rating-mismatch",
+          "privacy-label-mismatch"
+        ],
+        "reviewTopics": [
+          "trust"
+        ]
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "smarty.?me|smartyme|stellar ?tech|stellartech|apex ?tech"
+    },
+    {
+      "id": "billing",
+      "name": [
+        "Billing & cancel",
+        "가격·결제·해지"
+      ],
+      "color": "#b7791f",
+      "match": "price|cost|trial|subscription|refund|charge|billing|cancel|paid|free"
+    },
+    {
+      "id": "trust",
+      "name": [
+        "Trust & reviews",
+        "신뢰·후기"
+      ],
+      "color": "#7c5cbf",
+      "match": "scam|legit|review|complaint|safe|helpful|worth it|good app"
+    },
+    {
+      "id": "communication",
+      "name": [
+        "Communication skills",
+        "커뮤니케이션 스킬"
+      ],
+      "color": "#b0413e",
+      "match": "small talk|communication|public speaking|conversation|speaking|speak eloquently|confidence|social skills"
+    },
+    {
+      "id": "microlearning",
+      "name": [
+        "Microlearning & alternatives",
+        "마이크로러닝·대안"
+      ],
+      "color": "#a16207",
+      "match": "micro.?learning|15 minutes|daily learning|learn something|general knowledge|trivia|book summar|blinkist|headway|deepstash|alternative"
+    },
+    {
+      "id": "games",
+      "name": [
+        "Learning games",
+        "학습 게임"
+      ],
+      "color": "#1f7a8c",
+      "match": "physics|engineering|electricity|plumbing|canalization|auto mechanic|mechanic|finance game|brain training|investing|personal finance"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "billing",
+    "trust",
+    "communication",
+    "microlearning",
+    "games",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}
