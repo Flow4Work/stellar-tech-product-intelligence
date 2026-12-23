@@ -2,7 +2,7 @@ import data from '../../public/data/growth-competitor-benchmark.json';
 import s from './home-competitor-benchmark.module.css';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from './ui/tooltip';
 
-const compact=(n:number)=>Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(n);
+const diffLabel=(n:number)=>(Math.abs(n)/1e6).toFixed(1)+'M';
 const D:any=data;
 
 /* SmartyMe competitor apps: the store benchmark (Google Play installs, rating) replaces the web-traffic table. Same card, same classes. */
@@ -10,11 +10,11 @@ export function HomeCompetitorBenchmark({ko}:{ko:boolean}){
  const t=(en:string,kr:string)=>ko?kr:en;
  const rowsAll:any[]=D.rows||[];
  const base=rowsAll.find(r=>r.group==='base'&&r.store==='Google Play')||rowsAll.find(r=>r.group==='base')||rowsAll[0];
- const rows=rowsAll.filter(r=>r.group!=='base'&&r.store==='Google Play'&&Number.isFinite(r.installs)).sort((a,b)=>b.installs-a.installs).slice(0,11);
+ const rows=rowsAll.filter(r=>r.group!=='base'&&r.store==='Google Play'&&Number.isFinite(r.installs)).sort((a,b)=>b.installs-a.installs);
  const scale=Math.max(...rows.map(r=>Math.abs(Math.log2(r.installs/base.installs))),1);
  const period=String(D.period||'').replace('-','.');
  return <section className={s.card} data-competitor-benchmark>
-  <div className={s.header}><h2>{t('Competitor apps','경쟁사 앱')}</h2><a className={s.source} href={base.url} target="_blank" rel="noreferrer">Google Play <span title={t('Store listing data','스토어 표시값')}>{period}</span></a></div>
+  <div className={s.header}><h2>{t('Competitor apps','경쟁사 앱')}</h2><a className={s.source} href={String(D.sourceUrl||base.url)} target="_blank" rel="noreferrer">Chrome-Stats <span title={t('Chrome-Stats download estimate','Chrome-Stats 다운로드 추정치')}>{period}</span></a></div>
   <div className={s.content}>
    <div className={s.summary}><span className={s.summaryLabel}>{t('SmartyMe Google Play installs','SmartyMe 구글 플레이 설치')}</span><strong>{base.installsLabel}</strong></div>
    <div className={s.chartWrap}>
@@ -36,7 +36,7 @@ export function HomeCompetitorBenchmark({ko}:{ko:boolean}){
         <a className={s.name} href={r.url} target="_blank" rel="noreferrer" title={r.name+(r.note?' · '+r.note:'')+' · Google Play · '+period}>{r.shortName||r.name}</a>
         <div className={s.track} aria-hidden="true"><i style={{width:width+'%',left:change>=0?'50%':undefined,right:change<0?'50%':undefined}} data-positive={change>=0}/></div>
         <strong>{r.installsLabel}</strong>
-        <span className={s.difference} data-negative={change<0}>{change>0?'+':change<0?'−':''}{compact(Math.abs(change))}</span>
+        <span className={s.difference} data-negative={change<0}>{change>0?'+':change<0?'−':''}{diffLabel(change)}</span>
         <span className={s.secondary}>{typeof r.rating==='number'?r.rating.toFixed(1):'—'}</span>
        </div>;
       })}
